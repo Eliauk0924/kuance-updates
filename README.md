@@ -2,33 +2,17 @@
 
 在 Windows 桌面管理测款组合、商品链接与团队协作，按款号、组合和商品对比销量。
 
-**[下载 3.4.4 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.4.4/Kuance-Setup-3.4.4.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
+**[下载 3.4.5 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.4.5/Kuance-Setup-3.4.5.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
 
-## 3.4.4 更新
+## 3.4.5 更新
 
-### 千牛选品看大图
-
-- 鼠标移到商品缩略图上，可在旁边查看完整大图。移开或滚动自动收起，点击仍可勾选商品。
-- 选品列表和确认归组页都支持预览。优先加载原图，原图不可用时保留缩略图预览。
-
-### 运营权限
-
-- 所有正式云店新加运营时，默认勾选「生成组合」，老板可在提交前取消。已有运营、已发邀请、项目范围及其他权限不变。
-
-### 安装与升级
-
-- 老用户保存当前工作后，点击「检查更新 → 下载并安装」。本机店铺、商品、历史记录和云端授权保留。
-- 新用户下载 **Kuance-Setup-3.4.4.exe**。安装包不含店铺数据或登录凭据。手动升级请选择原安装目录。
-
-支持 Windows 10 / 11 x64。更新清单已签名，安装程序暂无 Windows 发布者证书。
-
-安装包 SHA-256 `80D5398C47B3F5EA5CC7F541DBFCC8A1159F4F60DFB63C7877BCE8A27D9291B6`
+undefined
 
 ### 统一工作台
 
 - 测款项目、生成组合、商品链接、任务和销量分析共用一个导航。保留原有筛选、模板、常用词和复盘功能。
 - 老板在「经营总览 → 统计范围」切换全部云店或单店，可查看累计和近 30 天销量、达标组合、待补链接和员工绩效。每店按商品 ID 去重，未核对的销量不计入合计。
-- 在「团队与权限 → 设置权限」按店配置运营的 10 项权限。原有账号授权和项目范围保留。授权后，运营可在自己的电脑核对本店商品，确认后同步到云端。
+- 在「团队与权限 → 设置权限」按店配置运营的 14 项权限。原有账号授权和项目范围保留。授权后，运营可在自己的电脑核对本店商品，确认后同步到云端。
 
 ### 团队协作
 
