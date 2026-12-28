@@ -2,13 +2,14 @@
 
 在 Windows 桌面管理测款组合、商品链接与团队协作，按款号、组合和商品对比销量。
 
-**[下载 3.4.6 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.4.6/Kuance-Setup-3.4.6.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
+**[下载 3.4.7 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.4.7/Kuance-Setup-3.4.7.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
 
-## 3.4.6 更新
+## 3.4.7 更新
 
-- 老板和店长可按店铺、日期查看经营趋势、上期对比、经营提醒和员工表现。老板查看全部店铺，店长仅汇总本人管理的店铺及其员工。运营保留原有权限和个人待办。
-- 商品销量按连续两天的累计快照计算增量，缺少基准的日期留空。达标日期按当前关联记录估算，实时达标进度在「当前进度」中查看。
-- 老用户保存编辑后点击「检查更新」即可原地升级，原有店铺、销量历史和账号权限保留。
+- 老板与店长按相同日期计算销量。可比读数不足时暂停增长判断，展示最近核对时间和待核对清单。当天核对后才提示满 7 天未出单。
+- 经营总览可切换当前在测、已解除关联和含历史商品，点击趋势日期、员工或店铺可查看对应明细。
+- 修复运营分配任务名单不全、姓名刷新延迟和员工明细时间范围不一致。老板在「团队与权限」点击员工岗位下的「指定店长」，可按店分配员工。同级店长不计入下属，未指定的员工由本店店长共同管理。
+- 升级保留原店铺、链接、销量历史和账号授权。
 
 ### 统一工作台
 
