@@ -2,16 +2,18 @@
 
 在 Windows 桌面管理测款组合、商品链接与团队协作，按款号、组合和商品对比销量。
 
-**[下载 3.4.5 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.4.5/Kuance-Setup-3.4.5.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
+**[下载 3.4.6 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.4.6/Kuance-Setup-3.4.6.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
 
-## 3.4.5 更新
+## 3.4.6 更新
 
-undefined
+- 老板和店长可按店铺、日期查看经营趋势、上期对比、经营提醒和员工表现。老板查看全部店铺，店长仅汇总本人管理的店铺及其员工。运营保留原有权限和个人待办。
+- 商品销量按连续两天的累计快照计算增量，缺少基准的日期留空。达标日期按当前关联记录估算，实时达标进度在「当前进度」中查看。
+- 老用户保存编辑后点击「检查更新」即可原地升级，原有店铺、销量历史和账号权限保留。
 
 ### 统一工作台
 
 - 测款项目、生成组合、商品链接、任务和销量分析共用一个导航。保留原有筛选、模板、常用词和复盘功能。
-- 老板在「经营总览 → 统计范围」切换全部云店或单店，可查看累计和近 30 天销量、达标组合、待补链接和员工绩效。每店按商品 ID 去重，未核对的销量不计入合计。
+- 老板在「经营总览 → 全部店铺」切换全部云店或单店，可查看累计和近 30 天销量、达标组合、待补链接和员工绩效。每店按商品 ID 去重，未核对的销量不计入合计。
 - 在「团队与权限 → 设置权限」按店配置运营的 14 项权限。原有账号授权和项目范围保留。授权后，运营可在自己的电脑核对本店商品，确认后同步到云端。
 
 ### 团队协作
