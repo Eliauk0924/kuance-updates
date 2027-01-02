@@ -2,13 +2,14 @@
 
 在 Windows 桌面管理测款组合、商品链接与团队协作，按款号、组合和商品对比销量。
 
-**[下载 3.5.12 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.5.12/Kuance-Setup-3.5.12.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
+**[下载 3.5.13 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.5.13/Kuance-Setup-3.5.13.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
 
-## 3.5.12 更新
+## 3.5.13 更新
 
-- 拆分工作台、本机保存、同步与云端处理模块，保留原有功能、店铺数据、登录状态和账号权限。
-- 统一各页面的待核对统计口径。多人同店操作时，继续按商品和字段核对保存结果，冲突由成员确认。
-- 兼容原有离线待传记录。建议同店成员在「检查更新」中升级，首次安装请下载下方 EXE。
+- 修复特定主图历史导致云店备份无法导出的问题。复盘支持换行，本机日期异常时可只读核对。
+- 同店多人保存常用词、模板、千牛货号和分析规则后复核结果。修复待核销量统计、店长任务消息和筛选刷新。
+- 修正千牛分次补齐销量和天猫链接识别，个人明细与消息可分页查找。手动检查更新增加备用来源核对。
+- 建议同店成员都通过「检查更新」升级，原有店铺、角色和权限保留。
 
 ### 统一工作台
 
