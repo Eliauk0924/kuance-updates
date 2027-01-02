@@ -2,15 +2,13 @@
 
 在 Windows 桌面管理测款组合、商品链接与团队协作，按款号、组合和商品对比销量。
 
-**[下载 3.5.11 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.5.11/Kuance-Setup-3.5.11.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
+**[下载 3.5.12 一键安装包](https://github.com/Eliauk0924/kuance-updates/releases/download/v3.5.12/Kuance-Setup-3.5.12.exe)**　·　[最新正式版](https://github.com/Eliauk0924/kuance-updates/releases/latest)　·　[历史版本](https://github.com/Eliauk0924/kuance-updates/releases)
 
-## 3.5.11 更新
+## 3.5.12 更新
 
-- 清空累计销量或近 30 天销量后，旧预览和断网补传不能再填回已清空的值。两列可独立重新核对。
-- 同步中心增加提交值、云端回读值与核对时间。换链后同事又改价时会提示，店长换链时也会记录新商品的首条图价。
-- 修复重新预览后遗留重复待办的问题。断线后按已确认的选择恢复，保留同批其他商品的待办。
-- 统计主机交接时保留未解决的冲突，减少重复核对。未启用统计主机的店铺仍可由员工手动统计。
-- 升级保留原店铺、商品、销量历史与账号权限。
+- 拆分工作台、本机保存、同步与云端处理模块，保留原有功能、店铺数据、登录状态和账号权限。
+- 统一各页面的待核对统计口径。多人同店操作时，继续按商品和字段核对保存结果，冲突由成员确认。
+- 兼容原有离线待传记录。建议同店成员在「检查更新」中升级，首次安装请下载下方 EXE。
 
 ### 统一工作台
 
